@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0 auto;
+    width: 375px;
+    box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.1);
+    font-family: "Funnel Sans", Arial, Helvetica, sans-serif;
+    background-color: #c6c6c6;
+}
+/* header section */
+header, main {
+    background-color: #fff;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-height: 67px;
+    padding: 16px;
+    border-bottom: solid 1px #c6c6c6;
+}
+
+header .logo {
+    width: 127px;
+    height: auto;
+    display: block;
+}
+
+header .user-icon img {
+   width: 34px;
+   height: 34px;
+   object-fit: cover;
+   border-radius: 50%;
+   display: block;
+}
+/* main content area */
+.user-infor {
+    display: flex;
+    align-items: center;
+    padding: 13px;  
+}
+.user-infor img {
+    object-fit: cover;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: block;
+}
+
+.user-infor h2 {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.user-infor p {
+    font-size: 12px;
+}
+
+.user-details {
+    margin-left: 8px;
+}
+
+/* post img area */
+.user-posts {
+    margin-bottom: 21px;
+}
+
+.user-posts img {
+    width: 100%;
+    height: 375px;
+}
+/* like area */
+.user-functionality {
+    margin-left: 10px;
+    padding-bottom: 16px;
+}
+.user-functionality div {
+    display: flex;
+    align-items: center;    
+    justify-content: start;
+    
+}
+.user-functionality img {
+    width: 23px;
+    height: 23px;
+    margin-right: 15px;
+}
+
+.user-functionality h2 {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.user-functionality p {
+    font-size: 12px;
+}
